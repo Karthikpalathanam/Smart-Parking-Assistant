@@ -4,7 +4,7 @@ Arduino UNO + HC-SR04 parking distance indicator with a Java Swing desktop monit
 
 ## Project contents
 - `arduino/SmartParkingAssistant.ino` — Arduino firmware
-- `java-app/` — Java 17 + Maven Swing desktop application
+- `java-app/` — Java 17
 - `wokwi/` — Wokwi circuit and simulation sketch
 - `docs/report.md` — English project report
 - `docs/index.html` — project documentation website for GitHub Pages
