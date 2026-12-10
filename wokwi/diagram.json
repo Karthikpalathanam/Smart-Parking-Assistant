@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "author": "Smart Parking Assistant",
+  "editor": "wokwi",
+  "parts": [
+    {"type":"wokwi-arduino-uno","id":"uno","top":0,"left":0,"attrs":{}},
+    {"type":"wokwi-hc-sr04","id":"ultrasonic","top":-145,"left":390,"attrs":{"distance":"100"}},
+    {"type":"wokwi-led","id":"green","top":-40,"left":600,"attrs":{"color":"green"}},
+    {"type":"wokwi-led","id":"yellow","top":40,"left":600,"attrs":{"color":"yellow"}},
+    {"type":"wokwi-led","id":"red","top":120,"left":600,"attrs":{"color":"red"}},
+    {"type":"wokwi-resistor","id":"rg","top":-40,"left":700,"attrs":{"value":"220"}},
+    {"type":"wokwi-resistor","id":"ry","top":40,"left":700,"attrs":{"value":"220"}},
+    {"type":"wokwi-resistor","id":"rr","top":120,"left":700,"attrs":{"value":"220"}},
+    {"type":"wokwi-buzzer","id":"buzzer","top":225,"left":600,"attrs":{}}
+  ],
+  "connections": [
+    ["uno:9","ultrasonic:TRIG","purple",[]],["uno:10","ultrasonic:ECHO","blue",[]],
+    ["uno:5V","ultrasonic:VCC","red",[]],["uno:GND.1","ultrasonic:GND","black",[]],
+    ["uno:4","rg:1","green",[]],["rg:2","green:A","green",[]],["green:C","uno:GND.1","black",[]],
+    ["uno:5","ry:1","orange",[]],["ry:2","yellow:A","yellow",[]],["yellow:C","uno:GND.1","black",[]],
+    ["uno:6","rr:1","red",[]],["rr:2","red:A","red",[]],["red:C","uno:GND.1","black",[]],
+    ["uno:3","buzzer:1","purple",[]],["buzzer:2","uno:GND.1","black",[]]
+  ]
+}
