@@ -18,7 +18,7 @@ Arduino UNO + HC-SR04 parking distance indicator with a Java Swing desktop monit
 - Buzzer (D3)
 
 ## Software
-- Java 17 and Maven
+- Java 17 
 - jSerialComm 2.11.0
 - Serial speed: 9600 baud, 8-N-1
 
